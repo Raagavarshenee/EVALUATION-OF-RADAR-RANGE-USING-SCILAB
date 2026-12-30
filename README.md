@@ -91,6 +91,10 @@ xtitle("Maximum Range vs Antenna Gain","Antenna Gain","Maximum Range");
 # MODEL GRAPH 
 <img width="1568" height="1080" alt="WhatsApp Image 2026-12-29 at 8 18 18 PM" src="https://github.com/user-attachments/assets/88a09405-f136-4dff-b46d-76908c210ac5" />
 
+MARK SPLIT-UP:
+<img width="1599" height="814" alt="WhatsApp Image 2026-12-30 at 2 31 01 PM" src="https://github.com/user-attachments/assets/012687e6-3337-4be5-979a-58ca2b3d05b6" />
+
+
 
 # RESULT
 Hence, frequency division multiplexing is simulated using scilab and multiple signals transmitted simulated using scilab and multiple signals transmitted simultaneously over a single channel using different frequency bands are observed.
